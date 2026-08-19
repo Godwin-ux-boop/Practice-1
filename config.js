@@ -1,2 +1,2 @@
-console.log("config.js")
-console.log("config versioning")
+console.log("config.js 2")
+console.log("versioning update 2")
